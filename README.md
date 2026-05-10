@@ -57,3 +57,4 @@ python pbkc/main.py ./synergy synergy_6MV --output_dir ./output
 2. `of.dat`：不同射野下的输出因子。
 3. `primflu.dat`：原射线注量剖面图。
 4. `params.dat`：物理参数的键值对（SAD、半影 FWHM、能量等）。
+# photonPBC
